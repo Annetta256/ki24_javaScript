@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang = "uk">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP-ЗАПИТИ</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>Надіслати HTTP-запит</h1>
+
+    <form id = "request-form">
+        <label for = "url-input">Введи URL:</label>
+        <input type = "url" id = "url-input" required>
+
+        <button type = "submit" id = "submit-button">Надсилання запиту</button>
+    </form>
+
+    <p id = "status-message"></p>
+    <p id="waiting-message"></p>
+    <pre id = "result-section"></pre>
+</body>
+</html>
